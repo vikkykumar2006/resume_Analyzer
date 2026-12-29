@@ -1,0 +1,14 @@
+.button{
+    border: none;
+    outline: none;
+    padding: 0.80rem 0.65rem;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    &.primary-button{
+        background-color: rgb(227, 35, 102);
+    }
+    &:active{
+        transform: scale(0.9);
+    };
+}

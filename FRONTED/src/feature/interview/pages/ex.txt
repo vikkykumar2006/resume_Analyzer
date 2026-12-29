@@ -1,0 +1,84 @@
+{
+  _id: ObjectId('6adce6bbfea110e59c733633'),
+  matchScore: NumberInt('85'),
+  technicalQuestions: [
+    {
+      question: 'How do you handle asynchronous operations in Node.js, and what are the advantages of using async/await over callbacks?',
+      intention: 'To assess backend proficiency and understanding of Node.js event loop and asynchronous control flow.',
+      answer: 'Asynchronous operations in Node.js can be handled using callbacks, promises, and async/await syntax. Async/await is built on top of promises and makes asynchronous code look and behave more like synchronous code, which greatly improves readability, simplifies error handling with try/catch blocks, and prevents callback hell.'
+    },
+    {
+      question: 'Can you explain how you integrated the Google Gemini API in your AI-Powered Job Preparation project?',
+      intention: 'To verify hands-on experience with third-party AI API integration and payload management.',
+      answer: 'In the AI-Powered Job Preparation application, I sent structured prompts containing the resume, job description, and self-description to the Google Gemini API using HTTP requests from the Node.js backend. I then parsed the JSON response returned by the model to dynamically render match scores, interview questions, and study plans on the frontend.'
+    },
+    {
+      question: 'What is the difference between SQL and NoSQL databases, and why did you choose MongoDB for StayEase?',
+      intention: 'To evaluate database knowledge and architectural decision-making skills.',
+      answer: 'SQL databases are relational with a fixed schema, whereas NoSQL databases like MongoDB are non-relational and store data as flexible, JSON-like documents. MongoDB was chosen for StayEase because property listings, reviews, and user attributes can have varying fields and benefit from a schema-less design that scales easily and handles nested data structures efficiently.'
+    }
+  ],
+  skillGaps: [
+    {
+      skill: 'React Native',
+      severity: 'medium'
+    },
+    {
+      skill: 'Automated Testing',
+      severity: 'high'
+    },
+    {
+      skill: 'Docker & Containerization',
+      severity: 'low'
+    }
+  ],
+  preparationPlan: [
+    {
+      day: NumberInt('1'),
+      focus: 'Core Node.js and Express.js Architecture',
+      tasks: [],
+      _id: ObjectId('6adce6bbfea110e59c733634')
+    },
+    {
+      day: NumberInt('2'),
+      focus: 'MongoDB and Mongoose ODM',
+      tasks: [],
+      _id: ObjectId('6adce6bbfea110e59c733635')
+    },
+    {
+      day: NumberInt('3'),
+      focus: 'API Integration and Asynchronous Programming',
+      tasks: [],
+      _id: ObjectId('6adce6bbfea110e59c733636')
+    },
+    {
+      day: NumberInt('4'),
+      focus: 'Data Structures and Algorithms',
+      tasks: [],
+      _id: ObjectId('6adce6bbfea110e59c733637')
+    },
+    {
+      day: NumberInt('5'),
+      focus: 'System Design and Scalability Basics',
+      tasks: [],
+      _id: ObjectId('6adce6bbfea110e59c733638')
+    },
+    {
+      day: NumberInt('6'),
+      focus: 'Behavioral Interview Preparation',
+      tasks: [],
+      _id: ObjectId('6adce6bbfea110e59c733639')
+    },
+    {
+      day: NumberInt('7'),
+      focus: 'Mock Interviews and Final Review',
+      tasks: [],
+      _id: ObjectId('6adce6bbfea110e59c73363a')
+    }
+  ],
+  user: ObjectId('6ac612ecf25fd7633c2964a3'),
+  behavioralQuestionSchema: [],
+  createdAt: ISODate('2026-10-24T17:11:23.882Z'),
+  updatedAt: ISODate('2026-10-24T17:11:23.882Z'),
+  __v: NumberInt('0')
+}
